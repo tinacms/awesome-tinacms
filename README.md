@@ -18,6 +18,7 @@ If you have a code-sample, custom field, theme, or plugin that you'd like to sha
 ## Custom Fields & Plugins
 
 * [TinaCMS SEO](https://github.com/pcode-at/tinacms-seo): Our vision of this package is to create the one stop shop for all your SEO concerns using TinaCMS, similar to the Wordpress Plugin Yoast.
+* [Plandalf for TinaCMS](https://github.com/plandalf/tinacms-plandalf): Rich-text templates for a buy button, a checkout on the page and a deadline timer, with the React components that render them.
 
 
 ## Themes
